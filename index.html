@@ -58,6 +58,7 @@
 </style>
 
 
+  \n<style>\n:root {\n  --mars-bg: #090d12;\n  --mars-section: #141a21;\n  --mars-card: #1a212a;\n  --mars-orange: #e66d39;\n  --mars-red: #a44c34;\n  --mars-text: #f3f0e9;\n  --mars-muted: #b7b9bd;\n}\nhtml, body, h1, h2, h3, h4 { font-family: "Lato", sans-serif; }\nhtml, body {\n  margin: 0; min-height: 100%; color: var(--mars-text) !important;\n  background: radial-gradient(ellipse at 85% 25%, rgba(164,76,52,.28) 0%, transparent 40%),\n              linear-gradient(110deg, #090d12 0%, #141a21 55%, #100d12 100%) !important;\n  background-attachment: fixed !important;\n}\n.w3-content, .w3-panel, .w3-row, .w3-container { background-color: transparent; }\n.w3-top, .w3-top .w3-row, .w3-top .w3-white, .w3-top .w3-button { background-color: #090d12 !important; }\n.w3-top { border-bottom: 1px solid rgba(230,109,57,.35); box-shadow: 0 4px 18px rgba(0,0,0,.35); }\n.w3-top .w3-button { color: var(--mars-text) !important; font-weight: 600; transition: transform .2s ease, box-shadow .2s ease, color .2s ease; }\n.w3-top .w3-button:hover { color: var(--mars-orange) !important; background-color: #1a212a !important; transform: translateY(-4px) scale(1.05); box-shadow: 0 4px 10px rgba(0,0,0,.2); }\n.w3-top .w3-button:active { transform: translateY(-1px) scale(1.02); }\nh1, h2, h3, h4, .w3-xxlarge, .w3-xlarge { color: var(--mars-text); }\np, li { color: var(--mars-muted); line-height: 1.75; }\n.w3-border-dark-grey { border-color: var(--mars-orange) !important; }\nimg { max-width: 100%; }\n.header { color: var(--mars-text); }\n.w3-dark-grey { background: linear-gradient(135deg, #292b30, #141a21) !important; }\n.demodots.w3-white { background-color: var(--mars-orange) !important; }\n.w3-container.w3-padding-64.w3-center { border-top-color: rgba(230,109,57,.45) !important; border-bottom-color: rgba(230,109,57,.45) !important; }\n.social-icon { width: 40px; height: 40px; object-fit: contain; margin: 10px; transition: transform .2s ease, opacity .2s ease; cursor: pointer; }\n.social-icon:hover { transform: scale(1.2); opacity: .7; }\n.hover-pop { transition: transform .2s ease, box-shadow .2s ease; }\n.hover-pop:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,.2); }\n@media (max-width: 750px) {\n  .w3-top .w3-col.s2, .w3-top .w3-col.s3 { width: 20%; }\n  .w3-top .w3-button { padding: 12px 4px; font-size: 13px; }\n  .w3-top img { width: 55% !important; min-width: 35px; }\n}\n@media (max-width: 600px) {\n  .w3-top .w3-row { display: flex; flex-wrap: wrap; align-items: center; }\n  .w3-top .w3-col { width: auto; flex: 1 1 auto; }\n  .w3-top img { min-width: 45px; }\n}\n</style>\n
   </head>
 <body>
 
@@ -65,7 +66,7 @@
 <div class="w3-top">
   <div class="w3-row w3-large w3-white" style="align-items: center;">
     <div class="w3-col s2" style="text-align:center;">
-       <a href="indext.html">
+       <a href="index.html">
       <img src="Legacy/legacy logo.png" style="width:30%;">
       </a>
     </div>
@@ -73,23 +74,9 @@
       <a href="index.html" class="w3-button w3-block">Home</a>
     </div>
     
-    <div class="w3-col s2 dropdown">
-    <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
-
-    <div class="dropdown-content">
-      <a href="project_manager.html">Project Manager</a>
-      <a href="business.html">Business</a>
-      <a href="dynamics.html">Dynamics</a>
-      <a href="chassis.html">Chassis</a>
-      <a href="suspension.html">Suspension</a>
-      <a href="drone.html">Drone</a>
-      <a href="science_mechanical.html">Science-Mechanical</a>
-      <a href="life_detection.html">Life Detection</a>
-      <a href="electrical.html">Electrical</a>
-      <a href="manufacturing.html">Manufacturing</a>
-      <a href="software.html">Software</a>
+    <div class="w3-col s2">
+      <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
     </div>
-  </div>
     
     <div class="w3-col s3">
       <a href="who_we_are.html" class="w3-button w3-block">Who we are</a>
@@ -463,82 +450,3 @@ button,
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-<script>
-// Slideshow
-var slideIndex = 1;
-showDivs(slideIndex);
-
-function plusDivs(n) {
-  showDivs(slideIndex += n);
-}
-
-function currentDiv(n) {
-  showDivs(slideIndex = n);
-}
-
-function showDivs(n) {
-  var i;
-  var x = document.getElementsByClassName("mySlides");
-  var dots = document.getElementsByClassName("demodots");
-  if (n > x.length) {slideIndex = 1}    
-  if (n < 1) {slideIndex = x.length} ;
-  for (i = 0; i < x.length; i++) {
-    x[i].style.display = "none";  
-  }
-  for (i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" w3-white", "");
-  }
-  x[slideIndex-1].style.display = "block";  
-  dots[slideIndex-1].className += " w3-white";
-}
-</script>
-
-
-<style>
-/* Dropdown container */
-.dropdown {
-  position: relative;
-}
-
-/* Hidden dropdown menu */
-.dropdown-content {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-
-  background-color: white;
-  min-width: 220px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-  border-radius: 8px;
-  z-index: 999;
-}
-
-/* Dropdown links */
-.dropdown-content a {
-  display: block;
-  padding: 10px 16px;
-  text-decoration: none;
-  color: black;
-  font-size: 15px;
-}
-
-/* Hover effect on links */
-.dropdown-content a:hover {
-  background-color: #f2f2f2;
-}
-
-/* Show dropdown on hover */
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-</style>
