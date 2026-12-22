@@ -1,0 +1,76 @@
+ <!DOCTYPE html> <!-- this basically tells us to make a document page -->
+<html>
+  <head> <!-- this is the actual code source where we input our fonts, links, etc -->
+    <title>Legacy Robotics</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+:root{--card:#1a212a;--orange:#e66d39;--text:#f3f0e9;--muted:#b7b9bd;}
+html,body,h1,h2,h3,h4{font-family:"Lato",sans-serif}
+html,body{margin:0;min-height:100vh;color:var(--text);
+  background:radial-gradient(ellipse at 85% 25%,#4c2921 0%,transparent 40%),linear-gradient(110deg,#090d12,#141a21,#100d12);
+  background-attachment:fixed}
+h1,h2,h3{color:var(--text)}
+p{color:var(--muted);line-height:1.75}
+img{max-width:100%}
+.w3-border-dark-grey{border-color:var(--orange)!important}
+
+/* Navigation (matches our_team.html) */
+.navbar{background:#090d12;border-bottom:1px solid #633c30;display:flex;align-items:center;justify-content:space-around;padding:12px;position:relative}
+.navbar img{width:65px}
+.navbar a{display:inline-block;color:var(--text);text-decoration:none;padding:15px 20px;font-size:16px;transition:0.3s}
+.navbar a:hover{color:var(--orange);background:var(--card);transform:translateY(-3px)}
+.dropdown{position:relative}
+.dropdown-content{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;background:var(--card);border:1px solid #633c30;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.4);z-index:999}
+.dropdown-content a{display:block;padding:10px 16px;font-size:15px}
+.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}
+@media (max-width:750px){.navbar{flex-wrap:wrap}.navbar a{padding:10px;font-size:13px}.dropdown-content a{padding:8px 16px}}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+  <a href="index.html"><img src="Legacy/legacy logo.png" alt="Legacy Robotics Logo"></a>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <a href="our_team.html">Our Teams</a>
+    <div class="dropdown-content">
+      <a href="project_manager.html">Project Manager</a>
+      <a href="business.html">Business</a>
+      <a href="dynamics.html">Dynamics</a>
+      <a href="chassis.html">Chassis</a>
+      <a href="suspension.html">Suspension</a>
+      <a href="drone.html">Drone</a>
+      <a href="science_mechanical.html">Science-Mechanical</a>
+      <a href="life_detection.html">Life Detection</a>
+      <a href="electrical.html">Electrical</a>
+      <a href="manufacturing.html">Manufacturing</a>
+      <a href="software.html">Software</a>
+    </div>
+  </div>
+  <a href="who_we_are.html">Who We Are</a>
+  <a href="contact.html">Donate</a>
+</div>
+
+<!-- Our mission -->
+<div class="w3-row w3-container">
+    <div class="w3-center w3-padding-64">
+      <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">About the Team</span>
+    </div>
+    <p style="font-size:18px; text-align:center;">
+     Legacy Robotics launched its Mars Rover initiative to bring together a strong community of passionate and ambitious undergraduate students, committed to advancing space exploration technology. Our team focuses on the entire development process, from designing to building, ultimately aiming to compete at the University Rover Challenge. This quarter, a team of 35 students work collaboratively to push the boundaries of robotics, precision engineering, and autonomous systems as we take on challenges. 
+    </p>
+    </div>
+</div>
+
+
+
+<div class="w3-center w3-padding-32">
+  <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">Recap!</span>
+</div>
+</body>
+</html>
