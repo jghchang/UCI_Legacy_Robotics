@@ -29,29 +29,29 @@
       color: var(--mars-text);
     }
 
-    /* Shared navigation styling — kept consistent with our_team.html */
-    .w3-top,
-    .w3-top .w3-row,
-    .w3-top .w3-white,
-    .w3-top .w3-button {
-      background-color: #090d12 !important;
+    /* NAVIGATION BAR (matches our_team.html) */
+    .navbar {
+      background-color: #090d12;
+      border-bottom: 1px solid #633c30;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 12px;
+      position: relative;
     }
-    .w3-top {
-      border-bottom: 1px solid rgba(230, 109, 57, 0.35);
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    .navbar img { width: 65px; }
+    .navbar a {
+      color: var(--mars-text);
+      text-decoration: none;
+      padding: 15px 20px;
+      font-size: 16px;
+      transition: 0.3s;
     }
-    .w3-top .w3-button {
-      color: var(--mars-text) !important;
-      font-weight: 600;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    .navbar a:hover {
+      color: var(--mars-orange);
+      background-color: #1a212a;
+      transform: translateY(-3px);
     }
-    .w3-top .w3-button:hover {
-      color: var(--mars-orange) !important;
-      background-color: #1a212a !important;
-      transform: translateY(-4px) scale(1.05);
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    }
-    .w3-top .w3-button:active { transform: translateY(-1px) scale(1.02); }
 
     .w3-content, .w3-panel, .w3-row, .w3-container { background-color: transparent; }
     h1, h2, h3, h4, .w3-xxlarge, .w3-xlarge { color: var(--mars-text); }
@@ -85,46 +85,26 @@
     }
 
     @media (max-width: 750px) {
-      .w3-top .w3-col.s2, .w3-top .w3-col.s3 { width: 20%; }
-      .w3-top .w3-button { padding: 12px 4px; font-size: 13px; }
-      .w3-top img { width: 55% !important; min-width: 35px; }
-    }
-    @media (max-width: 600px) {
-      .w3-top .w3-row { display: flex; flex-wrap: wrap; align-items: center; }
-      .w3-top .w3-col { width: auto; flex: 1 1 auto; }
-      .w3-top img { min-width: 45px; }
+      .navbar { flex-wrap: wrap; }
+      .navbar a { padding: 10px; font-size: 13px; }
     }
   </style>
 </head>
 <body>
 
-<!--TOP BAR-->
-<div class="w3-top">
-  <div class="w3-row w3-large w3-white" style="align-items: center;">
-    <div class="w3-col s2" style="text-align:center;">
-       <a href="index.html">
-      <img src="Legacy/legacy logo.png" style="width:30%;">
-      </a>
-    </div>
-    <div class="w3-col s2">
-      <a href="index.html" class="w3-button w3-block">Home</a>
-    </div>
-    
-    <div class="w3-col s2">
-      <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
-    </div>
-    
-    <div class="w3-col s3">
-      <a href="who_we_are.html" class="w3-button w3-block">Who we are</a>
-    </div>
-    <div class="w3-col s3">
-      <a href="contact.html" class="w3-button w3-block">Donate</a>
-    </div>
-  </div>
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+  <a href="index.html">
+    <img src="Legacy/legacy logo.png" alt="Legacy Robotics Logo">
+  </a>
+  <a href="index.html">Home</a>
+  <a href="our_team.html">Our Teams</a>
+  <a href="who_we_are.html">Who We Are</a>
+  <a href="contact.html">Donate</a>
 </div>
 
 <!-- TOP PART OF THE PAGE (PHOTO)-->
-<div class="w3-content" style="max-width:1100px;margin-top:80px;margin-bottom:80px">
+<div class="w3-content" style="max-width:1100px;margin-top:30px;margin-bottom:80px">
 
   <div class="w3-panel">
    <div class="header">
