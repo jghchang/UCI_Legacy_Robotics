@@ -7,65 +7,50 @@
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-    html,body,h1,h2,h3,h4 {font-family:"Lato", sans-serif}
-    .mySlides {display:none}
-    .w3-tag, .fa {cursor:pointer}
-    .w3-tag {height:15px;width:15px;padding:0;margin-top:6px}
-    </style>
+<style>
+:root{--card:#1a212a;--orange:#e66d39;--text:#f3f0e9;--muted:#b7b9bd;}
+html,body,h1,h2,h3,h4{font-family:"Lato",sans-serif}
+html,body{margin:0;min-height:100vh;color:var(--text);
+  background:radial-gradient(ellipse at 85% 25%,#4c2921 0%,transparent 40%),linear-gradient(110deg,#090d12,#141a21,#100d12);
+  background-attachment:fixed}
+h1,h2,h3{color:var(--text)}
+p{color:var(--muted);line-height:1.75}
+img{max-width:100%}
+.w3-border-dark-grey{border-color:var(--orange)!important}
 
-    <style>
- .social-icon {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-  margin: 10px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-  cursor: pointer;
-}
-.social-icon:hover {
-  transform: scale(1.2);
-  opacity: 0.7;
-}
-    </style>
+/* Navigation (matches our_team.html) */
+.navbar{background:#090d12;border-bottom:1px solid #633c30;display:flex;align-items:center;justify-content:space-around;padding:12px;position:relative}
+.navbar img{width:65px}
+.navbar a{display:inline-block;color:var(--text);text-decoration:none;padding:15px 20px;font-size:16px;transition:0.3s}
+.navbar a:hover{color:var(--orange);background:var(--card);transform:translateY(-3px)}
+.dropdown{position:relative}
+.dropdown-content{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;background:var(--card);border:1px solid #633c30;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.4);z-index:999}
+.dropdown-content a{display:block;padding:10px 16px;font-size:15px}
+.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}
+@media (max-width:750px){.navbar{flex-wrap:wrap}.navbar a{padding:10px;font-size:13px}.dropdown-content a{padding:8px 16px}}
 
-    <style>
-/* --- Lift-up physics for top nav links --- */
-.w3-top .w3-button {
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.w3-top .w3-button:hover {
-  transform: translateY(-4px) scale(1.05);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
-
-/* Optional: add slight shadow on click for tactile feedback */
-.w3-top .w3-button:active {
-  transform: translateY(-1px) scale(1.02);
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
-}
+/* Donate page */
+.donate-btn{display:inline-block;background:var(--orange);color:#090d12;font-weight:bold;text-decoration:none;padding:12px 24px;border-radius:4px}
+.donate-btn:hover{background:#f08050}
+form label{color:var(--text)}
+form input,form textarea{box-sizing:border-box;background:var(--card);color:var(--text);border:1px solid #393d42;border-radius:6px;font-family:inherit}
+form input:focus,form textarea:focus{border-color:var(--orange);outline:1px solid var(--orange)}
+form button{background:var(--orange);color:#090d12;font-weight:bold;border-radius:4px}
+.site-footer{background:#090d12;border-top:1px solid #633c30;margin-top:50px}
+.site-footer a{color:var(--text)}
+.social-icon{height:40px;object-fit:contain;margin:10px;transition:transform 0.2s ease,opacity 0.2s ease}
+.social-icon:hover{transform:scale(1.2);opacity:0.7}
+.uci-logo{background:#f3f0e9;border-radius:6px;padding:6px 10px}
 </style>
-
-
-  </head>
+</head>
 <body>
 
-<!-- Links (sit on top) -->
-<div class="w3-top">
-  <div class="w3-row w3-large w3-white" style="align-items: center;">
-    <div class="w3-col s2" style="text-align:center;">
-       <a href="index.html">
-      <img src="Legacy/legacy logo.png" style="width:30%;">
-      </a>
-    </div>
-    <div class="w3-col s2">
-      <a href="index.html" class="w3-button w3-block">Home</a>
-    </div>
-    
-  <div class="w3-col s2 dropdown">
-    <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
-
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+  <a href="index.html"><img src="Legacy/legacy logo.png" alt="Legacy Robotics Logo"></a>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <a href="our_team.html">Our Teams</a>
     <div class="dropdown-content">
       <a href="project_manager.html">Project Manager</a>
       <a href="business.html">Business</a>
@@ -80,19 +65,13 @@
       <a href="software.html">Software</a>
     </div>
   </div>
-    
-    <div class="w3-col s3">
-      <a href="who_we_are.html" class="w3-button w3-block">Who we are</a>
-    </div>
-    <div class="w3-col s3">
-      <a href="contact.html" class="w3-button w3-block">Donate</a>
-    </div>
-  </div>
+  <a href="who_we_are.html">Who We Are</a>
+  <a href="contact.html">Donate</a>
 </div>
 
- <h2 style="font-size:36px; text-align:center; text-decoration:underline;">
-  ZOTFUNDER
-</h2>
+<div class="w3-center w3-padding-32">
+  <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">ZOTFUNDER</span>
+</div>
 
 <!-- DONATION SECTION -->
 <div class="w3-row w3-padding-64"
@@ -107,7 +86,7 @@
       </span>
     </div>
 
-    <p style="color:#555; font-size:17px; text-align:center; line-height:1.7;">
+    <p style="font-size:17px; text-align:center; line-height:1.7;">
       Designing and manufacturing a fully equipped Mars Rover demands immense
       resources and steadfast support. Donations to the
       <strong>Engineering Team Projects Fund</strong> are the driving force
@@ -115,7 +94,7 @@
       rover but also enhances our team's enthusiasm and educational journey!
     </p>
 
-    <p style="color:#555; font-size:17px; text-align:center; line-height:1.7;">
+    <p style="font-size:17px; text-align:center; line-height:1.7;">
       Using the link below, you bring us closer and closer to exploring new
       frontiers and advancing the technology needed to build a rover capable
       of navigating the Martian landscape.
@@ -123,7 +102,7 @@
 
     <!-- BUTTON TO DONATION LINK -->
     <div class="w3-center w3-padding-16">
-      <a href="https://zotfunder.give.uci.edu/project/51131" class="w3-button w3-black w3-padding-large w3-round">
+      <a href="https://zotfunder.give.uci.edu/project/51131" class="donate-btn">
         DONATE HERE
       </a>
     </div>
@@ -137,7 +116,6 @@
   </div>
 
 </div>
-```
 
 <div class="w3-row w3-container">
     <div class="w3-center w3-padding-64">
@@ -163,25 +141,25 @@
   <textarea name="message" rows="6" placeholder="Write your message..." required style="width:100%; padding:10px;"></textarea>
 
 
- <p style="font-size:12px; text-align:left; color: red">
+ <p style="font-size:12px; text-align:left; color: var(--orange)">
     * Indicates required field
     </p>
 
   
-  <button type="submit" style="margin-top:20px; padding:12px 20px; background:#ddd; border:none; cursor:pointer;">
+  <button type="submit" style="margin-top:20px; padding:12px 20px; border:none; cursor:pointer;">
     Submit
   </button>
 </form>
 
 <!-- footer -->
-<footer class="w3-container w3-padding-32 w3-light-grey">
+<footer class="site-footer w3-container w3-padding-32">
   <div class="w3-row w3-container" 
        style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
     
     <!-- Left Text -->
     <div class="footer-text">
      <img src="Legacy/University-of-California-Irvine-Logo.png"
-       alt="Legacy Robotics"
+       class="uci-logo" alt="UC Irvine"
        style="width: 180px; height: auto;">
     </div>
 
@@ -199,47 +177,5 @@
     </div>
   </div>
 </footer>
-
-
-
-<style>
-/* Dropdown container */
-.dropdown {
-  position: relative;
-}
-
-/* Hidden dropdown menu */
-.dropdown-content {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-
-  background-color: white;
-  min-width: 220px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-  border-radius: 8px;
-  z-index: 999;
-}
-
-/* Dropdown links */
-.dropdown-content a {
-  display: block;
-  padding: 10px 16px;
-  text-decoration: none;
-  color: black;
-  font-size: 15px;
-}
-
-/* Hover effect on links */
-.dropdown-content a:hover {
-  background-color: #f2f2f2;
-}
-
-/* Show dropdown on hover */
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-</style>
-
-
+</body>
+</html>
