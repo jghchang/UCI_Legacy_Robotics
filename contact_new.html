@@ -1,0 +1,181 @@
+  <!DOCTYPE html> <!-- this basically tells us to make a document page -->
+<html>
+  <head> <!-- this is the actual code source where we input our fonts, links, etc -->
+    <title>Legacy Robotics</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+:root{--card:#1a212a;--orange:#e66d39;--text:#f3f0e9;--muted:#b7b9bd;}
+html,body,h1,h2,h3,h4{font-family:"Lato",sans-serif}
+html,body{margin:0;min-height:100vh;color:var(--text);
+  background:radial-gradient(ellipse at 85% 25%,#4c2921 0%,transparent 40%),linear-gradient(110deg,#090d12,#141a21,#100d12);
+  background-attachment:fixed}
+h1,h2,h3{color:var(--text)}
+p{color:var(--muted);line-height:1.75}
+img{max-width:100%}
+.w3-border-dark-grey{border-color:var(--orange)!important}
+
+/* Navigation (matches our_team.html) */
+.navbar{background:#090d12;border-bottom:1px solid #633c30;display:flex;align-items:center;justify-content:space-around;padding:12px;position:relative}
+.navbar img{width:65px}
+.navbar a{display:inline-block;color:var(--text);text-decoration:none;padding:15px 20px;font-size:16px;transition:0.3s}
+.navbar a:hover{color:var(--orange);background:var(--card);transform:translateY(-3px)}
+.dropdown{position:relative}
+.dropdown-content{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;background:var(--card);border:1px solid #633c30;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.4);z-index:999}
+.dropdown-content a{display:block;padding:10px 16px;font-size:15px}
+.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}
+@media (max-width:750px){.navbar{flex-wrap:wrap}.navbar a{padding:10px;font-size:13px}.dropdown-content a{padding:8px 16px}}
+
+/* Donate page */
+.donate-btn{display:inline-block;background:var(--orange);color:#090d12;font-weight:bold;text-decoration:none;padding:12px 24px;border-radius:4px}
+.donate-btn:hover{background:#f08050}
+form label{color:var(--text)}
+form input,form textarea{box-sizing:border-box;background:var(--card);color:var(--text);border:1px solid #393d42;border-radius:6px;font-family:inherit}
+form input:focus,form textarea:focus{border-color:var(--orange);outline:1px solid var(--orange)}
+form button{background:var(--orange);color:#090d12;font-weight:bold;border-radius:4px}
+.site-footer{background:#090d12;border-top:1px solid #633c30;margin-top:50px}
+.site-footer a{color:var(--text)}
+.social-icon{height:40px;object-fit:contain;margin:10px;transition:transform 0.2s ease,opacity 0.2s ease}
+.social-icon:hover{transform:scale(1.2);opacity:0.7}
+.uci-logo{background:#f3f0e9;border-radius:6px;padding:6px 10px}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+  <a href="index.html"><img src="Legacy/legacy logo.png" alt="Legacy Robotics Logo"></a>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <a href="our_team.html">Our Teams</a>
+    <div class="dropdown-content">
+      <a href="project_manager.html">Project Manager</a>
+      <a href="business.html">Business</a>
+      <a href="dynamics.html">Dynamics</a>
+      <a href="chassis.html">Chassis</a>
+      <a href="suspension.html">Suspension</a>
+      <a href="drone.html">Drone</a>
+      <a href="science_mechanical.html">Science-Mechanical</a>
+      <a href="life_detection.html">Life Detection</a>
+      <a href="electrical.html">Electrical</a>
+      <a href="manufacturing.html">Manufacturing</a>
+      <a href="software.html">Software</a>
+    </div>
+  </div>
+  <a href="who_we_are.html">Who We Are</a>
+  <a href="contact.html">Donate</a>
+</div>
+
+<div class="w3-center w3-padding-32">
+  <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">ZOTFUNDER</span>
+</div>
+
+<!-- DONATION SECTION -->
+<div class="w3-row w3-padding-64"
+     style="align-items:center; display:flex; flex-wrap:wrap;">
+
+  <!-- Text (left side) -->
+  <div class="w3-half" style="padding:0 30px; box-sizing:border-box;">
+
+    <div class="w3-center w3-padding-32">
+      <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">
+        We need your help
+      </span>
+    </div>
+
+    <p style="font-size:17px; text-align:center; line-height:1.7;">
+      Designing and manufacturing a fully equipped Mars Rover demands immense
+      resources and steadfast support. Donations to the
+      <strong>Engineering Team Projects Fund</strong> are the driving force
+      behind our progress. Your support not only elevates the quality of the
+      rover but also enhances our team's enthusiasm and educational journey!
+    </p>
+
+    <p style="font-size:17px; text-align:center; line-height:1.7;">
+      Using the link below, you bring us closer and closer to exploring new
+      frontiers and advancing the technology needed to build a rover capable
+      of navigating the Martian landscape.
+    </p>
+
+    <!-- BUTTON TO DONATION LINK -->
+    <div class="w3-center w3-padding-16">
+      <a href="https://zotfunder.give.uci.edu/project/51131" class="donate-btn">
+        DONATE HERE
+      </a>
+    </div>
+  </div>
+
+  <!-- Image (right side) -->
+  <div class="w3-half w3-center">
+    <img src="Legacy/zotfunder.png"
+         alt="Fundraiser picture"
+         style="width:100%; max-width:650px; border-radius:6px;">
+  </div>
+
+</div>
+
+<div class="w3-row w3-container">
+    <div class="w3-center w3-padding-64">
+      <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">Contact Us</span>
+    </div>
+    <p style="font-size:18px; text-align:center;">
+      Interested in joining? Want to learn more? Feel free to contact us!
+    </p>
+    </div>
+  </div>
+
+<form action="https://formspree.io/f/xkjodype" method="POST" style="max-width:600px; margin: 40px auto;">
+  <label>Name *</label>
+  <div style="display:flex; gap:10px;">
+    <input type="text" name="firstName" placeholder="First" required style="width:50%; padding:10px;">
+    <input type="text" name="lastName" placeholder="Last" required style="width:50%; padding:10px;">
+  </div>
+
+  <label style="display:block; margin-top:20px;">Email *</label>
+  <input type="email" name="email" placeholder="Enter your email" required style="width:100%; padding:10px;">
+
+  <label style="display:block; margin-top:20px;">Comment *</label>
+  <textarea name="message" rows="6" placeholder="Write your message..." required style="width:100%; padding:10px;"></textarea>
+
+
+ <p style="font-size:12px; text-align:left; color: var(--orange)">
+    * Indicates required field
+    </p>
+
+  
+  <button type="submit" style="margin-top:20px; padding:12px 20px; border:none; cursor:pointer;">
+    Submit
+  </button>
+</form>
+
+<!-- footer -->
+<footer class="site-footer w3-container w3-padding-32">
+  <div class="w3-row w3-container" 
+       style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <!-- Left Text -->
+    <div class="footer-text">
+     <img src="Legacy/University-of-California-Irvine-Logo.png"
+       class="uci-logo" alt="UC Irvine"
+       style="width: 180px; height: auto;">
+    </div>
+
+    <!-- Right Social Icons -->
+    <div class="footer-icons" style="display: flex; gap: 20px; align-items: center;">
+      <a href="https://www.instagram.com/legacyuci/" target="_blank" class="social-link">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" 
+             alt="Instagram" class="social-icon" style="width:40px;">
+      </a>
+      <a href="https://www.linkedin.com/company/legacy-robotics/posts/?feedView=all" target="_blank" class="social-link">
+        <img src="https://sb.kaleidousercontent.com/67418/400x400/d2ee90c914/linkedin-logo.png" 
+             alt="LinkedIn" class="social-icon" style="width:40px;">
+      </a>
+      <a href="https://oel.eng.uci.edu/student-clubs-project-teams/">Active Projects @ UCI</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
