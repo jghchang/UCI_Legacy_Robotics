@@ -1,0 +1,452 @@
+<!DOCTYPE html> <!-- this basically tells us to make a document page -->
+<html>
+  <head> <!-- this is the actual code source where we input our fonts, links, etc -->
+    <title>Legacy Robotics</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+    html,body,h1,h2,h3,h4 {font-family:"Lato", sans-serif}
+    .mySlides {display:none}
+    .w3-tag, .fa {cursor:pointer}
+    .w3-tag {height:15px;width:15px;padding:0;margin-top:6px}
+    </style>
+    
+    <style>
+ .social-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin: 10px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+.social-icon:hover {
+  transform: scale(1.2);
+  opacity: 0.7;
+}
+    </style>
+    <style>
+
+.hover-pop {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-pop:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+</style>
+<style>
+/* --- Lift-up physics for top nav links --- */
+.w3-top .w3-button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.w3-top .w3-button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional: add slight shadow on click for tactile feedback */
+.w3-top .w3-button:active {
+  transform: translateY(-1px) scale(1.02);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+</style>
+
+
+  \n<style>\n:root {\n  --mars-bg: #090d12;\n  --mars-section: #141a21;\n  --mars-card: #1a212a;\n  --mars-orange: #e66d39;\n  --mars-red: #a44c34;\n  --mars-text: #f3f0e9;\n  --mars-muted: #b7b9bd;\n}\nhtml, body, h1, h2, h3, h4 { font-family: "Lato", sans-serif; }\nhtml, body {\n  margin: 0; min-height: 100%; color: var(--mars-text) !important;\n  background: radial-gradient(ellipse at 85% 25%, rgba(164,76,52,.28) 0%, transparent 40%),\n              linear-gradient(110deg, #090d12 0%, #141a21 55%, #100d12 100%) !important;\n  background-attachment: fixed !important;\n}\n.w3-content, .w3-panel, .w3-row, .w3-container { background-color: transparent; }\n.w3-top, .w3-top .w3-row, .w3-top .w3-white, .w3-top .w3-button { background-color: #090d12 !important; }\n.w3-top { border-bottom: 1px solid rgba(230,109,57,.35); box-shadow: 0 4px 18px rgba(0,0,0,.35); }\n.w3-top .w3-button { color: var(--mars-text) !important; font-weight: 600; transition: transform .2s ease, box-shadow .2s ease, color .2s ease; }\n.w3-top .w3-button:hover { color: var(--mars-orange) !important; background-color: #1a212a !important; transform: translateY(-4px) scale(1.05); box-shadow: 0 4px 10px rgba(0,0,0,.2); }\n.w3-top .w3-button:active { transform: translateY(-1px) scale(1.02); }\nh1, h2, h3, h4, .w3-xxlarge, .w3-xlarge { color: var(--mars-text); }\np, li { color: var(--mars-muted); line-height: 1.75; }\n.w3-border-dark-grey { border-color: var(--mars-orange) !important; }\nimg { max-width: 100%; }\n.header { color: var(--mars-text); }\n.w3-dark-grey { background: linear-gradient(135deg, #292b30, #141a21) !important; }\n.demodots.w3-white { background-color: var(--mars-orange) !important; }\n.w3-container.w3-padding-64.w3-center { border-top-color: rgba(230,109,57,.45) !important; border-bottom-color: rgba(230,109,57,.45) !important; }\n.social-icon { width: 40px; height: 40px; object-fit: contain; margin: 10px; transition: transform .2s ease, opacity .2s ease; cursor: pointer; }\n.social-icon:hover { transform: scale(1.2); opacity: .7; }\n.hover-pop { transition: transform .2s ease, box-shadow .2s ease; }\n.hover-pop:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,.2); }\n@media (max-width: 750px) {\n  .w3-top .w3-col.s2, .w3-top .w3-col.s3 { width: 20%; }\n  .w3-top .w3-button { padding: 12px 4px; font-size: 13px; }\n  .w3-top img { width: 55% !important; min-width: 35px; }\n}\n@media (max-width: 600px) {\n  .w3-top .w3-row { display: flex; flex-wrap: wrap; align-items: center; }\n  .w3-top .w3-col { width: auto; flex: 1 1 auto; }\n  .w3-top img { min-width: 45px; }\n}\n</style>\n
+  </head>
+<body>
+
+<!--TOP BAR-->
+<div class="w3-top">
+  <div class="w3-row w3-large w3-white" style="align-items: center;">
+    <div class="w3-col s2" style="text-align:center;">
+       <a href="index.html">
+      <img src="Legacy/legacy logo.png" style="width:30%;">
+      </a>
+    </div>
+    <div class="w3-col s2">
+      <a href="index.html" class="w3-button w3-block">Home</a>
+    </div>
+    
+    <div class="w3-col s2">
+      <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
+    </div>
+    
+    <div class="w3-col s3">
+      <a href="who_we_are.html" class="w3-button w3-block">Who we are</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="contact.html" class="w3-button w3-block">Donate</a>
+    </div>
+  </div>
+</div>
+
+<!-- TOP PART OF THE PAGE (PHOTO)-->
+<div class="w3-content" style="max-width:1100px;margin-top:80px;margin-bottom:80px">
+
+  <div class="w3-panel">
+   <div class="header">
+  <div style="display: flex; justify-content: center;">
+  <img src="Legacy/legacy_robotics.png" style="width:70%;">
+  </div>
+ <div class="w3-container" style="position: relative; height:500px; overflow:hidden;">
+
+
+  <!-- OUR MISSION STATEMENT -->
+  <div class="w3-row w3-container">
+    <div class="w3-center w3-padding-64">
+      <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">Our Mission</span>
+    </div>
+    <p style="font-size:18px; text-align:center;">
+      Legacy Robotics is a student-run team operating out of UC Irvine, Samueli School of Engineering. We promote the concepts of STEM (Science, Technology, Engineering, and Mathematics) through building robots. We aim to inspire innovation and teamwork throught the application of cutting-edge technology, foster hands-on engineering expreience with practical projects, and cultivate a passion for engineering among students.
+    </p>
+    </div>
+  </div>
+
+
+     
+
+<!-- OUR GOALS STATEMENT (PHOTO) -->
+<div class="w3-row w3-padding-64">
+  <!-- rover image (left side) -->
+  <div class="w3-half w3-center">
+    <img src="Legacy/legacy rover.png" alt="Rover Model" style="width:80%; max-width:500px;">
+  </div>
+
+  <!-- OUR GOALS STATEMENT -->
+  <div class="w3-half">
+    <div class="w3-center w3-padding-32">
+      <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">Our Goals</span>
+    </div>
+    <ol style="font-size:18px; text-align:justify; margin-right:50px;">
+      <li>Fabricate a fully-functional rover by Spring 2027</li>
+      <li>Iterate and improve on design in time for our Winter Design Review 2027 </li>
+      <li>Submit our rover for the Systems Acceptance Review (SAR) and compete in the Canadian Rover challenge and the University Rover Challenge (UCR) 2027!</li>
+    </ol>
+  </div>
+</div>
+  
+
+ <div class="w3-center w3-padding-32">
+      <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">Events and Fundraisers</span>
+  </div>
+
+
+<!-- SLIDESHOW-->
+<div style="display:flex; justify-content:center; align-items:center; margin-top:40px;">
+  <div style="max-width:900px; width:90%;">
+
+    <div class="mySlides">
+      <img src="Legacy/Legacy 1.jpg"
+           style="width:50%; height:600px; object-fit:cover; border-radius:10px; display:block; margin:0 auto;">
+    </div>
+
+    <div class="mySlides">
+      <img src="Legacy/Legacy 2.jpg"
+           style="width:50%; height:600px; object-fit:cover; border-radius:10px; display:block; margin:0 auto;">
+    </div>
+
+    <div class="mySlides">
+      <img src="Legacy/Legacy 3.png"
+           style="width:50%; height:600px; object-fit:cover; border-radius:10px; display:block; margin:0 auto;">
+    </div>
+  </div>
+</div>
+
+
+    <!-- Controls -->
+<div class="w3-container w3-dark-grey w3-padding w3-xlarge" 
+     style="
+       display:flex; 
+       justify-content:space-between; 
+       align-items:center; 
+       max-width:600px; 
+       margin:30px auto; 
+       border-radius:15px; 
+       padding:15px 25px; 
+       background:linear-gradient(135deg, #2f2f2f, #1c1c1c); 
+       box-shadow:0 4px 12px rgba(0,0,0,0.25);
+     ">
+
+  <!-- Left Arrow -->
+  <div onclick="plusDivs(-1)" 
+       style="
+         cursor:pointer; 
+         width:65px; 
+         height:65px; 
+         display:flex; 
+         justify-content:center; 
+         align-items:center; 
+         border-radius:50%; 
+         background:radial-gradient(circle, #444 0%, #222 80%); 
+         transition:all 0.25s ease;
+         box-shadow:0 4px 10px rgba(0,0,0,0.3);
+       "
+       onmouseover="this.style.background='radial-gradient(circle, #008080, #004d4d)'; this.style.transform='scale(1.1)'"
+       onmouseout="this.style.background='radial-gradient(circle, #444 0%, #222 80%)'; this.style.transform='scale(1)'">
+    <i class="fa fa-arrow-left" style="font-size:32px; color:white;"></i>
+  </div>
+
+  <!-- Dots -->
+  <div class="w3-center" style="display:flex; gap:10px;">
+    <span class="w3-tag demodots" 
+          style="width:15px; height:15px; border-radius:50%; border:2px solid #aaa; background:transparent; cursor:pointer; transition:0.3s;"
+          onclick="currentDiv(1)"
+          onmouseover="this.style.background='#00b3b3'"
+          onmouseout="this.style.background='transparent'"></span>
+    <span class="w3-tag demodots" 
+          style="width:15px; height:15px; border-radius:50%; border:2px solid #aaa; background:transparent; cursor:pointer; transition:0.3s;"
+          onclick="currentDiv(2)"
+          onmouseover="this.style.background='#00b3b3'"
+          onmouseout="this.style.background='transparent'"></span>
+    <span class="w3-tag demodots" 
+          style="width:15px; height:15px; border-radius:50%; border:2px solid #aaa; background:transparent; cursor:pointer; transition:0.3s;"
+          onclick="currentDiv(3)"
+          onmouseover="this.style.background='#00b3b3'"
+          onmouseout="this.style.background='transparent'"></span>
+ 
+  </div>
+
+  <!-- Right Arrow -->
+  <div onclick="plusDivs(1)" 
+       style="
+         cursor:pointer; 
+         width:65px; 
+         height:65px; 
+         display:flex; 
+         justify-content:center; 
+         align-items:center; 
+         border-radius:50%; 
+         background:radial-gradient(circle, #444 0%, #222 80%); 
+         transition:all 0.25s ease;
+         box-shadow:0 4px 10px rgba(0,0,0,0.3);
+       "
+       onmouseover="this.style.background='radial-gradient(circle, #008080, #004d4d)'; this.style.transform='scale(1.1)'"
+       onmouseout="this.style.background='radial-gradient(circle, #444 0%, #222 80%)'; this.style.transform='scale(1)'">
+    <i class="fa fa-arrow-right" style="font-size:32px; color:white;"></i>
+  </div>
+</div>
+
+</div>
+
+
+
+
+     
+<!-- SPONSOR SECTION -->
+<div class="w3-container w3-padding-64 w3-center" 
+     style="border-top: 1px solid #000; border-bottom: 1px solid #000;">
+
+  <h2 class="w3-xxlarge" style="font-weight:500; margin-bottom:40px;">Our Sponsors</h2>
+
+  <div class="w3-row-padding w3-center" style="max-width:900px; margin:auto;">
+    <!-- Sponsor 1 -->
+    <div class="w3-half w3-padding-16">
+      <img src="Legacy/Parker_logo2.png" alt="Rover Model" style="width:80%; max-width:500px;">
+    </div>
+
+    <div class="w3-half w3-padding-16">
+      <img src="Legacy/Ansys_logo.jpg" alt="Rover Model" style="width:80%; max-width:500px;">
+    </div>
+
+    <div class="w3-half w3-padding-16">
+      <img src="Legacy/ttm_logo.png" alt="Rover Model" style="width:80%; max-width:500px;">
+    </div>
+
+    <div class="w3-half w3-padding-16">
+      <img src="Legacy/protocase_logo.webp" alt="Rover Model" style="width:80%; max-width:500px;">
+    </div>
+    
+  </div>
+</div>
+</div>
+
+
+
+<!-- Footer. This section contains an ad for W3Schools Spaces. You can leave it to support us. -->
+<script>
+// Slideshow
+var slideIndex = 1;
+showDivs(slideIndex);
+
+function plusDivs(n) {
+  showDivs(slideIndex += n);
+}
+
+function currentDiv(n) {
+  showDivs(slideIndex = n);
+}
+
+function showDivs(n) {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("demodots");
+  if (n > x.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = x.length} ;
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" w3-white", "");
+  }
+  x[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " w3-white";
+}
+</script>
+
+
+<style>
+/* =========================================================
+   LEGACY ROBOTICS — MARS THEME
+   Theme overrides: dark charcoal, Mars red, and warm orange
+   ========================================================= */
+
+:root {
+  --mars-bg: #090d12;
+  --mars-section: #141a21;
+  --mars-card: #1a212a;
+  --mars-orange: #e66d39;
+  --mars-red: #a44c34;
+  --mars-text: #f3f0e9;
+  --mars-muted: #b7b9bd;
+}
+
+/* Main page background and default text */
+html, body {
+  background:
+    radial-gradient(ellipse at 85% 25%, rgba(164, 76, 52, 0.28) 0%, transparent 38%),
+    linear-gradient(110deg, #090d12 0%, #141a21 55%, #100d12 100%) !important;
+  background-attachment: fixed !important;
+  color: var(--mars-text) !important;
+  margin: 0;
+  min-height: 100%;
+}
+
+/* Keep the main content areas transparent so the Mars background shows */
+.w3-content,
+.w3-panel,
+.w3-row,
+.w3-container {
+  background-color: transparent;
+}
+
+/* Navigation bar */
+.w3-top,
+.w3-top .w3-row,
+.w3-top .w3-white,
+.w3-top .w3-button {
+  background-color: #090d12 !important;
+}
+
+.w3-top {
+  border-bottom: 1px solid rgba(230, 109, 57, 0.35);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.w3-top .w3-button {
+  color: var(--mars-text) !important;
+  font-weight: 600;
+}
+
+.w3-top .w3-button:hover {
+  color: var(--mars-orange) !important;
+  background-color: #1a212a !important;
+}
+
+/* Headings and mission text */
+h1, h2, h3, h4,
+.w3-xxlarge,
+.w3-xlarge {
+  color: var(--mars-text);
+}
+
+p, li {
+  color: var(--mars-muted);
+  line-height: 1.75;
+}
+
+/* Orange heading underline */
+.w3-border-dark-grey {
+  border-color: var(--mars-orange) !important;
+}
+
+/* Give the mission and goals sections a little separation */
+.w3-row.w3-container {
+  border-color: rgba(230, 109, 57, 0.25);
+}
+
+/* Images */
+img {
+  max-width: 100%;
+}
+
+/* Dropdown menu */
+.dropdown-content {
+  background-color: #141a21 !important;
+  border: 1px solid rgba(230, 109, 57, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: var(--mars-text) !important;
+}
+
+.dropdown-content a:hover {
+  color: white !important;
+  background-color: var(--mars-orange) !important;
+}
+
+/* Slideshow controls */
+.w3-dark-grey {
+  background: linear-gradient(135deg, #292b30, #141a21) !important;
+}
+
+.demodots.w3-white {
+  background-color: var(--mars-orange) !important;
+}
+
+/* Sponsor section */
+.w3-container.w3-padding-64.w3-center {
+  border-top-color: rgba(230, 109, 57, 0.45) !important;
+  border-bottom-color: rgba(230, 109, 57, 0.45) !important;
+}
+
+/* Links and interactive elements */
+a {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+button,
+.w3-button {
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .w3-top .w3-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .w3-top .w3-col {
+    width: auto;
+    flex: 1 1 auto;
+  }
+
+  .w3-top img {
+    min-width: 45px;
+  }
+}
+</style>
+
+</body>
+</html>
