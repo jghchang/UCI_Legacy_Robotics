@@ -7,48 +7,37 @@
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-    html,body,h1,h2,h3,h4 {font-family:"Lato", sans-serif}
-    .mySlides {display:none}
-    .w3-tag, .fa {cursor:pointer}
-    .w3-tag {height:15px;width:15px;padding:0;margin-top:6px}
-    </style>
-    <style>
-/* --- Lift-up physics for top nav links --- */
-.w3-top .w3-button {
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
+<style>
+:root{--card:#1a212a;--orange:#e66d39;--text:#f3f0e9;--muted:#b7b9bd;}
+html,body,h1,h2,h3,h4{font-family:"Lato",sans-serif}
+html,body{margin:0;min-height:100vh;color:var(--text);
+  background:radial-gradient(ellipse at 85% 25%,#4c2921 0%,transparent 40%),linear-gradient(110deg,#090d12,#141a21,#100d12);
+  background-attachment:fixed}
+h1,h2,h3{color:var(--text)}
+p{color:var(--muted);line-height:1.75}
+img{max-width:100%}
+.w3-border-dark-grey{border-color:var(--orange)!important}
 
-.w3-top .w3-button:hover {
-  transform: translateY(-4px) scale(1.05);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
-
-/* Optional: add slight shadow on click for tactile feedback */
-.w3-top .w3-button:active {
-  transform: translateY(-1px) scale(1.02);
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
-}
+/* Navigation (matches our_team.html) */
+.navbar{background:#090d12;border-bottom:1px solid #633c30;display:flex;align-items:center;justify-content:space-around;padding:12px;position:relative}
+.navbar img{width:65px}
+.navbar a{display:inline-block;color:var(--text);text-decoration:none;padding:15px 20px;font-size:16px;transition:0.3s}
+.navbar a:hover{color:var(--orange);background:var(--card);transform:translateY(-3px)}
+.dropdown{position:relative}
+.dropdown-content{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;background:var(--card);border:1px solid #633c30;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.4);z-index:999}
+.dropdown-content a{display:block;padding:10px 16px;font-size:15px}
+.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}
+@media (max-width:750px){.navbar{flex-wrap:wrap}.navbar a{padding:10px;font-size:13px}.dropdown-content a{padding:8px 16px}}
 </style>
-
-  </head>
+</head>
 <body>
 
-<!-- Links (sit on top) -->
-<div class="w3-top">
-  <div class="w3-row w3-large w3-white" style="align-items: center;">
-    <div class="w3-col s2" style="text-align:center;">
-       <a href="index.html">
-      <img src="Legacy/legacy logo.png" style="width:30%;">
-      </a>
-    </div>
-    <div class="w3-col s2">
-      <a href="index.html" class="w3-button w3-block">Home</a>
-    </div>
-   
-   <div class="w3-col s2 dropdown">
-    <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
-
+<!-- NAVIGATION BAR -->
+<div class="navbar">
+  <a href="index.html"><img src="Legacy/legacy logo.png" alt="Legacy Robotics Logo"></a>
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <a href="our_team.html">Our Teams</a>
     <div class="dropdown-content">
       <a href="project_manager.html">Project Manager</a>
       <a href="business.html">Business</a>
@@ -63,17 +52,9 @@
       <a href="software.html">Software</a>
     </div>
   </div>
-   
-    <div class="w3-col s3">
-      <a href="who_we_are.html" class="w3-button w3-block">Who we are</a>
-    </div>
-    <div class="w3-col s3">
-      <a href="contact.html" class="w3-button w3-block">Donate</a>
-    </div>
-  </div>
+  <a href="who_we_are.html">Who We Are</a>
+  <a href="contact.html">Donate</a>
 </div>
-
-
 
 <!-- Our mission -->
 <div class="w3-row w3-container">
@@ -88,66 +69,8 @@
 
 
 
-<h2 style="font-size:36px; text-align:center; text-decoration:underline;">
-  Recap!
-</h2>
-
-
-
-
-
-
-<style>
-/* Dropdown container */
-.dropdown {
-  position: relative;
-}
-
-/* Hidden dropdown menu */
-.dropdown-content {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-
-  background-color: white;
-  min-width: 220px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-  border-radius: 8px;
-  z-index: 999;
-}
-
-/* Dropdown links */
-.dropdown-content a {
-  display: block;
-  padding: 10px 16px;
-  text-decoration: none;
-  color: black;
-  font-size: 15px;
-}
-
-/* Hover effect on links */
-.dropdown-content a:hover {
-  background-color: #f2f2f2;
-}
-
-/* Show dropdown on hover */
-.dropdown:hover .dropdown-content {
-  display: block;
-}
-</style>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<div class="w3-center w3-padding-32">
+  <span class="w3-xxlarge w3-bottombar w3-border-dark-grey w3-padding-16">Recap!</span>
+</div>
+</body>
+</html>
