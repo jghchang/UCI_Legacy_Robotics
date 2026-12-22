@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Legacy Robotics | Our Teams</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    :root {
+      --mars-bg: #090d12;
+      --mars-section: #141a21;
+      --mars-card: #1a212a;
+      --mars-orange: #e66d39;
+      --mars-red: #a44c34;
+      --mars-text: #f3f0e9;
+      --mars-muted: #b7b9bd;
+    }
+
+    html, body, h1, h2, h3, h4 {
+      font-family: "Lato", sans-serif;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background:
+        radial-gradient(ellipse at 85% 25%, rgba(164, 76, 52, 0.28) 0%, transparent 40%),
+        linear-gradient(110deg, #090d12 0%, #141a21 55%, #100d12 100%);
+      background-attachment: fixed;
+      color: var(--mars-text);
+    }
+
+    /* Navigation bar: same W3.CSS row and column layout as index.html,
+       with the Our Teams dropdown removed. */
+    .w3-top,
+    .w3-top .w3-row,
+    .w3-top .w3-white,
+    .w3-top .w3-button {
+      background-color: #090d12 !important;
+    }
+
+    .w3-top {
+      border-bottom: 1px solid rgba(230, 109, 57, 0.35);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .w3-top .w3-button {
+      color: var(--mars-text) !important;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .w3-top .w3-button:hover {
+      color: var(--mars-orange) !important;
+      background-color: #1a212a !important;
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .w3-top .w3-button:active {
+      transform: translateY(-1px) scale(1.02);
+    }
+
+    /* Page introduction */
+    .page-intro {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 125px 25px 45px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--mars-orange);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .page-intro h1 {
+      margin: 15px 0 20px;
+      color: var(--mars-text);
+      font-size: clamp(40px, 6vw, 64px);
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .page-intro h1 span {
+      color: var(--mars-orange);
+    }
+
+    .page-intro p {
+      max-width: 850px;
+      margin: 0 auto;
+      color: var(--mars-muted);
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* Existing team photo from the original Our Team page */
+    .team-photo {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 15px 25px 65px;
+      text-align: center;
+    }
+
+    .team-photo img {
+      display: block;
+      width: 80%;
+      max-width: 900px;
+      height: auto;
+      margin: 0 auto;
+      border: 1px solid rgba(230, 109, 57, 0.45);
+      border-radius: 12px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Team cards */
+    .teams-section {
+      padding: 65px 25px 85px;
+      background: rgba(9, 13, 18, 0.45);
+      border-top: 1px solid rgba(230, 109, 57, 0.2);
+    }
+
+    .teams-inner {
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .section-heading {
+      margin: 0;
+      color: var(--mars-text);
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .section-description {
+      max-width: 700px;
+      margin: 15px auto 40px;
+      color: var(--mars-muted);
+      font-size: 16px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .team-card {
+      display: flex;
+      min-height: 220px;
+      flex-direction: column;
+      justify-content: center;
+      padding: 27px 24px;
+      border: 1px solid #393d42;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #1a212a, #11161c);
+      color: var(--mars-text);
+      text-align: center;
+      text-decoration: none;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .team-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--mars-orange);
+      box-shadow: 0 12px 28px rgba(230, 109, 57, 0.13);
+    }
+
+    .team-number {
+      margin-bottom: 13px;
+      color: var(--mars-orange);
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .team-card h3 {
+      margin: 5px 0 12px;
+      color: var(--mars-text);
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .team-card p {
+      margin: 0;
+      color: var(--mars-muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .team-link {
+      margin-top: 18px;
+      color: var(--mars-orange);
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 35px 20px;
+      border-top: 1px solid rgba(230, 109, 57, 0.35);
+      background: #090d12;
+      text-align: center;
+    }
+
+    footer h3 {
+      margin: 0 0 10px;
+      color: var(--mars-text);
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    footer p {
+      margin: 6px 0;
+      color: var(--mars-muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 750px) {
+      .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .w3-top .w3-col.s2,
+      .w3-top .w3-col.s3 {
+        width: 20%;
+      }
+
+      .w3-top .w3-button {
+        padding: 12px 4px;
+        font-size: 13px;
+      }
+
+      .w3-top img {
+        width: 55% !important;
+        min-width: 35px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .page-intro {
+        padding-top: 115px;
+      }
+
+      .page-intro p {
+        font-size: 16px;
+      }
+
+      .team-photo img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP BAR: MATCHES INDEX.HTML; NO DROPDOWN MENU -->
+  <div class="w3-top">
+    <div class="w3-row w3-large w3-white" style="align-items: center;">
+      <div class="w3-col s2" style="text-align:center;">
+        <a href="index.html">
+          <img src="Legacy/legacy logo.png" style="width:30%;" alt="Legacy Robotics logo">
+        </a>
+      </div>
+
+      <div class="w3-col s2">
+        <a href="index.html" class="w3-button w3-block">Home</a>
+      </div>
+
+      <div class="w3-col s2">
+        <a href="our_team.html" class="w3-button w3-block">Our Teams</a>
+      </div>
+
+      <div class="w3-col s3">
+        <a href="who_we_are.html" class="w3-button w3-block">Who we are</a>
+      </div>
+
+      <div class="w3-col s3">
+        <a href="contact.html" class="w3-button w3-block">Donate</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- OUR TEAM INTRODUCTION -->
+  <header class="page-intro">
+    <div class="eyebrow">UC IRVINE · UNIVERSITY ROVER CHALLENGE</div>
+    <h1>OUR <span>TEAMS</span></h1>
+    <p>
+      Here at Legacy Robotics, our team is made up of multiple passionate students
+      from diverse disciplines, collaborating across different sub-teams to bring
+      innovation to life and push the boundaries of space exploration.
+    </p>
+  </header>
+
+  <!-- TEAM PHOTO: PRESERVES THE ORIGINAL IMAGE PATH -->
+  <div class="team-photo">
+    <img src="Photos_Legacy/Legacy Team photos.jpg" alt="Legacy Robotics team">
+  </div>
+
+  <!-- TEAM DIVISIONS -->
+  <section class="teams-section">
+    <div class="teams-inner">
+      <div class="eyebrow" style="text-align:center;">THE PEOPLE BEHIND THE ROVER</div>
+      <h2 class="section-heading">MEET OUR DIVISIONS</h2>
+      <p class="section-description">
+        Each team contributes a different area of expertise to the design,
+        development, and operation of our rover. Select a division to learn more.
+      </p>
+
+      <div class="team-grid">
+        <a href="project_manager.html" class="team-card">
+          <div class="team-number">TEAM 01</div>
+          <h3>Project Manager</h3>
+          <p>Coordinates project planning, team operations, schedules, and collaboration across divisions.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="business.html" class="team-card">
+          <div class="team-number">TEAM 02</div>
+          <h3>Business</h3>
+          <p>Supports fundraising, sponsorships, outreach, marketing, and the team's resources.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="dynamics.html" class="team-card">
+          <div class="team-number">TEAM 03</div>
+          <h3>Dynamics</h3>
+          <p>Works on the rover's dynamic mechanical systems and mobility-related design.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="chassis.html" class="team-card">
+          <div class="team-number">TEAM 04</div>
+          <h3>Chassis</h3>
+          <p>Develops the rover's main frame and structural components.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="suspension.html" class="team-card">
+          <div class="team-number">TEAM 05</div>
+          <h3>Suspension</h3>
+          <p>Designs suspension components to help the rover travel over uneven terrain.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="drone.html" class="team-card">
+          <div class="team-number">TEAM 06</div>
+          <h3>Drone</h3>
+          <p>Develops the drone platform and its role in supporting exploration tasks.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="science_mechanical.html" class="team-card">
+          <div class="team-number">TEAM 07</div>
+          <h3>Science-Mechanical</h3>
+          <p>Designs and builds mechanical components for the rover's science systems.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="life_detection.html" class="team-card">
+          <div class="team-number">TEAM 08</div>
+          <h3>Life Detection</h3>
+          <p>Works on the science instruments and processes used to investigate possible signs of life.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="electrical.html" class="team-card">
+          <div class="team-number">TEAM 09</div>
+          <h3>Electrical</h3>
+          <p>Develops electrical hardware, power distribution, and communication systems.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="manufacturing.html" class="team-card">
+          <div class="team-number">TEAM 10</div>
+          <h3>Manufacturing</h3>
+          <p>Fabricates and assembles components to turn engineering designs into hardware.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+
+        <a href="software.html" class="team-card">
+          <div class="team-number">TEAM 11</div>
+          <h3>Software</h3>
+          <p>Develops the software that supports rover control, autonomy, and operation.</p>
+          <div class="team-link">EXPLORE TEAM →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>LEGACY ROBOTICS</h3>
+    <p>University of California, Irvine</p>
+    <p>Engineering Beyond Earth.</p>
+    <p>© 2026 Legacy Robotics</p>
+  </footer>
+
+</body>
+</html>
