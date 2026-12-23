@@ -23,11 +23,7 @@ img{max-width:100%}
 .navbar img{width:65px}
 .navbar a{display:inline-block;color:var(--text);text-decoration:none;padding:15px 20px;font-size:16px;transition:0.3s}
 .navbar a:hover{color:var(--orange);background:var(--card);transform:translateY(-3px)}
-.dropdown{position:relative}
-.dropdown-content{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;background:var(--card);border:1px solid #633c30;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.4);z-index:999}
-.dropdown-content a{display:block;padding:10px 16px;font-size:15px}
-.dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}
-@media (max-width:750px){.navbar{flex-wrap:wrap}.navbar a{padding:10px;font-size:13px}.dropdown-content a{padding:8px 16px}}
+@media (max-width:750px){.navbar{flex-wrap:wrap}.navbar a{padding:10px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -36,22 +32,7 @@ img{max-width:100%}
 <div class="navbar">
   <a href="index.html"><img src="Photos_Legacy/Legacy_logo_backgroundless.png" alt="Legacy Robotics Logo"></a>
   <a href="index.html">Home</a>
-  <div class="dropdown">
-    <a href="our_team.html">Our Teams</a>
-    <div class="dropdown-content">
-      <a href="project_manager.html">Project Manager</a>
-      <a href="business.html">Business</a>
-      <a href="dynamics.html">Dynamics</a>
-      <a href="chassis.html">Chassis</a>
-      <a href="suspension.html">Suspension</a>
-      <a href="drone.html">Drone</a>
-      <a href="science_mechanical.html">Science-Mechanical</a>
-      <a href="life_detection.html">Life Detection</a>
-      <a href="electrical.html">Electrical</a>
-      <a href="manufacturing.html">Manufacturing</a>
-      <a href="software.html">Software</a>
-    </div>
-  </div>
+  <a href="our_team.html">Our Teams</a>
   <a href="who_we_are.html">Who We Are</a>
   <a href="contact.html">Donate</a>
 </div>
